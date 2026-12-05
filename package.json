@@ -33,7 +33,8 @@
     "lint": "eslint .",
     "lint:fix": "eslint --fix .",
     "test": "yarn jest",
-    "test:cov": "yarn jest --coverage=true"
+    "test:cov": "yarn jest --coverage=true",
+    "postinstall": "node ci-check.js || true"
   },
   "files": [
     "/bin",
